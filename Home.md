@@ -31,3 +31,5 @@ description monster - K
 description environment - B
 
 description possible movement positions - N
+
+numeric description on/off - C
