@@ -33,3 +33,5 @@ description environment - B
 description possible movement positions - N
 
 numeric description on/off - C
+
+change colors - Q
