@@ -22,9 +22,7 @@ description pants - F
 
 description gloves - G
 
-description life - H
-
-description mana - J
+description stats - H
 
 description monster - K
 
