@@ -1,4 +1,5 @@
 **Game information**
+
 In order to change the game's language we need to change the languages.properties file and put ES, GL, EN or NL in order to play in Spanish, Galician, English or Dutch, respectively.
 
 In some occasions the generated sentences are not read directly. This is because \textit{Java Access Bridge} is not correctly added or the correct version is incompatible (it's recommended to install both the 32 and 64 bit versions). 
