@@ -1,4 +1,3 @@
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/GPLv3_Logo.svg/2000px-GPLv3_Logo.svg.png)
 **Game information**
 
 In order to change the game's language we need to change the languages.properties file and put ES, GL, EN or NL in order to play in Spanish, Galician, English or Dutch, respectively.
